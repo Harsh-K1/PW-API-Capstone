@@ -1,0 +1,24 @@
+{
+  "name": "pw-api-capstone",
+  "version": "1.0.0",
+  "description": "Playwright API automation framework for DummyJSON — capstone project",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test --grep \"@api\"",
+    "test:api": "playwright test --grep \"@api\"",
+    "test:smoke": "playwright test --grep \"@smoke\"",
+    "test:regression": "playwright test --grep \"@regression\"",
+    "report": "npx playwright show-report"
+  },
+  "keywords": ["playwright", "api-testing", "typescript", "dummyjson"],
+  "author": "Harsh",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "ajv": "^8.18.0",
+    "dotenv": "^17.3.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
